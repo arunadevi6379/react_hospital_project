@@ -1,0 +1,30 @@
+/* Blinking notification badge */
+.notification-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: red;
+  color: white;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 4px 6px;
+  border-radius: 50%;
+  animation: blink 1s infinite;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  min-height: 20px;
+  z-index: 10;
+}
+
+@keyframes blink {
+  0%, 50%, 100% { opacity: 1; }
+  25%, 75% { opacity: 0; }
+}
+
+/* Optional: blinking alert text */
+.blinking {
+  animation: blink 1s infinite;
+  color: red;
+}
